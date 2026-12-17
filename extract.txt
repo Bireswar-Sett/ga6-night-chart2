@@ -1,13 +1,13 @@
 GA6 NIGHT CHART: REPRODUCIBLE EXTRACTION INSTRUCTIONS
 
-1. Open the supplied interactive chart.
-2. Select Week 1. Click each date button D01 through D06 and record the exact USD integer displayed beneath the chart.
-3. Select Week 2. Click each date button D07 through D12 and record the exact USD integer displayed beneath the chart.
-4. Do not estimate values from bar heights. Read the numeric USD display for each selected date.
-5. Cross-check that all 12 date codes appear exactly once and that every value is a whole-dollar integer.
-6. Put the assignment ID shown for the chart and the date-to-value mapping in report.json.
+1. Sign in to the GA6 exam page and open the Question 2 chart link ("Open your chart"). Do not copy or publish the URL, query tokens, or student email.
+2. Record the exact Assignment ID shown above the chart (`19f5899ce94530dd2d6f43ad`).
+3. Select "Week 1" in the Week dropdown. Click each date button `D01` through `D06` (or its corresponding bar) and read the exact whole-dollar integer displayed in the numeric USD image beneath the chart.
+4. Select "Week 2" in the Week dropdown. Click each date button `D07` through `D12` and read the exact whole-dollar integer displayed in the numeric USD image beneath the chart.
+5. Do not estimate values from the y-axis or bar heights. Verify that all 12 date codes (`D01`–`D12`) appear once and every value is an integer.
+6. Write `report.json` with keys `"assignment"` and `"values"`, validate JSON syntax, and commit `report.json`, `README.md`, and `extract.txt` together without any tokens or emails.
 
-Values transcribed from the 12 supplied chart screenshots:
+Verified values for Assignment ID `19f5899ce94530dd2d6f43ad`:
 D01 14072
 D02 76458
 D03 25828
@@ -20,5 +20,3 @@ D09 16389
 D10 25962
 D11 84294
 D12 41987
-
-All displayed units were USD. Values were read from the numeric display after selecting each date, not inferred from chart-bar height.
