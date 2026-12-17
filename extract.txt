@@ -1,0 +1,24 @@
+GA6 NIGHT CHART: REPRODUCIBLE EXTRACTION INSTRUCTIONS
+
+1. Open the supplied interactive chart.
+2. Select Week 1. Click each date button D01 through D06 and record the exact USD integer displayed beneath the chart.
+3. Select Week 2. Click each date button D07 through D12 and record the exact USD integer displayed beneath the chart.
+4. Do not estimate values from bar heights. Read the numeric USD display for each selected date.
+5. Cross-check that all 12 date codes appear exactly once and that every value is a whole-dollar integer.
+6. Put the assignment ID shown for the chart and the date-to-value mapping in report.json.
+
+Values transcribed from the 12 supplied chart screenshots:
+D01 14072
+D02 76458
+D03 25828
+D04 24395
+D05 86294
+D06 27223
+D07 64724
+D08 51715
+D09 16389
+D10 25962
+D11 84294
+D12 41987
+
+All displayed units were USD. Values were read from the numeric display after selecting each date, not inferred from chart-bar height.
